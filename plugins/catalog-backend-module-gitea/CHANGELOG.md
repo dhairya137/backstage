@@ -1,5 +1,12 @@
 # @backstage/plugin-catalog-backend-module-gitea
 
+## 0.1.20-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.1.19
 
 ### Patch Changes

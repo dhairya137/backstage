@@ -1,5 +1,12 @@
 # @backstage/plugin-catalog-node
 
+## 4.0.1-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/backend-test-utils@1.13.1-next.0
+
 ## 4.0.0
 
 ### Patch Changes

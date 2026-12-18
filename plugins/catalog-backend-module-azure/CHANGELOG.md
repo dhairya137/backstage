@@ -1,5 +1,13 @@
 # @backstage/plugin-catalog-backend-module-azure
 
+## 0.3.27-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-events-node@0.5.2-next.0
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.3.26
 
 ### Patch Changes

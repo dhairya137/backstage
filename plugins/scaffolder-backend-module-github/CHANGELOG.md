@@ -1,5 +1,13 @@
 # @backstage/plugin-scaffolder-backend-module-github
 
+## 0.10.6-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+  - @backstage/plugin-scaffolder-node@2.0.1-next.0
+
 ## 0.10.5
 
 ### Patch Changes

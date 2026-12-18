@@ -1,5 +1,13 @@
 # @backstage/plugin-auth-backend
 
+## 0.32.1-next.0
+
+### Patch Changes
+
+- 1a68f60: Fixed a race condition in the OIDC server where concurrent token exchange or authorization session resolution requests could reuse a single-use authorization code or overwrite an already resolved authorization session.
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.32.0
 
 ### Minor Changes

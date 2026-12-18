@@ -1,5 +1,12 @@
 # @backstage/plugin-notifications-backend-module-slack
 
+## 0.4.10-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.4.9
 
 ### Patch Changes

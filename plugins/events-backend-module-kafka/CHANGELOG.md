@@ -1,5 +1,12 @@
 # @backstage/plugin-events-backend-module-kafka
 
+## 0.3.12-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-events-node@0.5.2-next.0
+
 ## 0.3.11
 
 ### Patch Changes

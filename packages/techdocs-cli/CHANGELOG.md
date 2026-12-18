@@ -1,5 +1,12 @@
 # @techdocs/cli
 
+## 1.15.2-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/backend-defaults@0.20.1-next.0
+
 ## 1.15.1
 
 ### Patch Changes

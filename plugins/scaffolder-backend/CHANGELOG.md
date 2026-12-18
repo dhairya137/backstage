@@ -1,5 +1,14 @@
 # @backstage/plugin-scaffolder-backend
 
+## 4.3.3-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-events-node@0.5.2-next.0
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+  - @backstage/plugin-scaffolder-node@2.0.1-next.0
+
 ## 4.3.2
 
 ### Patch Changes

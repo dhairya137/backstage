@@ -1,5 +1,12 @@
 # @backstage/plugin-scaffolder-backend-module-gerrit
 
+## 0.2.29-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-scaffolder-node@2.0.1-next.0
+
 ## 0.2.28
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @backstage/plugin-events-backend-module-bitbucket-server
 
+## 0.1.20-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-events-node@0.5.2-next.0
+
 ## 0.1.19
 
 ### Patch Changes

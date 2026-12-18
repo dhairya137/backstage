@@ -1,5 +1,12 @@
 # @backstage/plugin-auth-backend-module-github-provider
 
+## 0.5.11-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.5.10
 
 ### Patch Changes

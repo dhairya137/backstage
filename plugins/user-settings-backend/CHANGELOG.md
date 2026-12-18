@@ -1,5 +1,12 @@
 # @backstage/plugin-user-settings-backend
 
+## 0.4.11-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-signals-node@0.2.9-next.0
+
 ## 0.4.10
 
 ### Patch Changes

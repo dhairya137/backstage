@@ -249,5 +249,30 @@
     "@backstage/plugin-user-settings-backend": "0.4.10",
     "@backstage/plugin-user-settings-common": "0.1.1"
   },
-  "changesets": []
+  "changesets": [
+    "app-visualizer-translatable-page-titles",
+    "auth-oidc-atomic-code-consumption",
+    "blue-signals-travel",
+    "catalog-dependency-of-components-card",
+    "catalog-graph-card-fill-height",
+    "catalog-literal-search",
+    "catalog-unprocessed-entities-translatable-page-titles",
+    "create-app-1797610570",
+    "devtools-translatable-page-titles",
+    "github-auth-callback-v6",
+    "gitlab-org-user-create-bot-filter",
+    "logviewer-ansi-reset",
+    "quiet-lakes-travel",
+    "renovate-382d4e2",
+    "renovate-6f8b193",
+    "renovate-7665530",
+    "scaffolder-react-stepper-omit-extra-data",
+    "scheduler-abort-signal-github",
+    "scheduler-abort-signal-sqs",
+    "support-plugin-token-algorithms",
+    "techdocs-build-memory-leak",
+    "translatable-page-titles",
+    "ui-card-bottom-fade",
+    "ui-table-first-last-pages"
+  ]
 }

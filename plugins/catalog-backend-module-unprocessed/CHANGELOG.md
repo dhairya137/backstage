@@ -1,5 +1,12 @@
 # @backstage/plugin-catalog-backend-module-unprocessed
 
+## 0.6.20-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.6.19
 
 ### Patch Changes

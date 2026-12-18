@@ -1,5 +1,13 @@
 # @backstage/plugin-notifications-backend
 
+## 0.6.13-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-signals-node@0.2.9-next.0
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.6.12
 
 ### Patch Changes

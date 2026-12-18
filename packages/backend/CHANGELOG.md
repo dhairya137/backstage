@@ -1,5 +1,34 @@
 # example-backend
 
+## 0.0.58-next.0
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/plugin-auth-backend@0.32.1-next.0
+  - @backstage/plugin-signals-backend@0.3.23-next.0
+  - @backstage/plugin-catalog-backend@4.1.1-next.0
+  - @backstage/plugin-kubernetes-backend@0.22.1-next.0
+  - @backstage/backend-defaults@0.20.1-next.0
+  - @backstage/plugin-techdocs-backend@2.5.1-next.0
+  - @backstage/plugin-auth-backend-module-github-provider@0.5.11-next.0
+  - @backstage/plugin-notifications-backend@0.6.13-next.0
+  - @backstage/plugin-catalog-backend-module-logs@0.1.30-next.0
+  - @backstage/plugin-events-backend@0.6.10-next.0
+  - @backstage/plugin-events-backend-module-google-pubsub@0.2.11-next.0
+  - @backstage/plugin-scaffolder-backend@4.3.3-next.0
+  - @backstage/plugin-mcp-actions-backend@0.2.6-next.0
+  - @backstage/plugin-user-settings-backend@0.4.11-next.0
+  - @backstage/plugin-catalog-backend-module-ai-model@0.1.8-next.0
+  - @backstage/plugin-catalog-backend-module-openapi@0.2.30-next.0
+  - @backstage/plugin-catalog-backend-module-scaffolder-entity-model@0.2.28-next.0
+  - @backstage/plugin-catalog-backend-module-unprocessed@0.6.20-next.0
+  - @backstage/plugin-scaffolder-backend-module-github@0.10.6-next.0
+  - @backstage/plugin-search-backend-module-catalog@0.3.23-next.0
+  - @backstage/plugin-search-backend-module-techdocs@0.4.22-next.0
+  - @backstage/plugin-catalog-backend-module-backstage-openapi@0.5.22-next.0
+  - @backstage/plugin-scaffolder-backend-module-notifications@0.1.30-next.0
+
 ## 0.0.57
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @backstage/plugin-catalog-backend
 
+## 4.1.1-next.0
+
+### Patch Changes
+
+- c0ee448: Fixed catalog text searches that treated underscores and percent signs as wildcards. Searching for `payments_api` now excludes `payments-api` from results, counts, and exports.
+- Updated dependencies
+  - @backstage/plugin-events-node@0.5.2-next.0
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 4.1.0
 
 ### Minor Changes

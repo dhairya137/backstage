@@ -1,5 +1,13 @@
 # @backstage/plugin-catalog-backend-module-gcp
 
+## 0.3.27-next.0
+
+### Patch Changes
+
+- 2aa3cca: Updated dependency `@google-cloud/container` to `^7.0.0`.
+- Updated dependencies
+  - @backstage/plugin-catalog-node@4.0.1-next.0
+
 ## 0.3.26
 
 ### Patch Changes
